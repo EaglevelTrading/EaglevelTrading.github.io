@@ -1,0 +1,413 @@
+<!DOCTYPE html><html lang="en" style="color-scheme:dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tue Dec 1 · New York market scenario</title><meta property="og:title" content="Tue Dec 1 · New York market scenario"><meta property="og:type" content="article"><meta property="og:url" content="https://eagleveltrading.github.io/en/scenario-2026-12-01-ny.html"><meta property="og:image" content="https://eagleveltrading.github.io/img/card-scenario-2026-12-01-ny.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Tue Dec 1 · New York market scenario"><meta name="twitter:image" content="https://eagleveltrading.github.io/img/card-scenario-2026-12-01-ny.png"><style>
+:root{--bg:#0e0e10;--card:#17171a;--fg:#ececee;--mut:#9a9aa3;--line:#2b2b30;--soft:#202024;--acc:#e8e8eb;--accsoft:#26262b;
+--win:#35d08a;--loss:#ff5d6c;--zone:rgba(255,255,255,.09);--up:#d9d9de;--dn:#6b6b73}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,"Hiragino Sans","Yu Gothic UI","Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:16px 16px 40px}a{color:var(--mut)}
+nav{display:flex;justify-content:space-between;font-size:13px;margin-bottom:10px}nav a{text-decoration:none}
+header{border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+header .d{color:var(--mut);font-size:13px}header h1{margin:2px 0 0;font-size:24px;font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:14px}
+h2{font-size:16px;margin:0 0 10px;color:var(--fg)}.cap{font-size:12px;color:var(--mut);margin:10px 0 4px}
+.vs,.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:560px){.vs,.two{grid-template-columns:1fr}}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:3px 0}.reason{font-size:13px;color:var(--mut);margin:0 0 6px 50px}
+.tag{font-size:11px;background:var(--acc);color:#111;border-radius:4px;padding:1px 6px}
+.buy,.sell{color:var(--fg)}.win{color:var(--win)}.loss{color:var(--loss)}.muted{color:var(--mut)}.small{font-size:12px;margin-top:6px}
+.meter{display:inline-flex;gap:2px}.meter i{width:14px;height:6px;border-radius:3px;background:var(--line)}.meter i.on{background:var(--fg)}
+.badge{font-size:12px;border-radius:999px;padding:2px 10px;background:var(--soft);color:var(--mut)}.badge.good{background:var(--accsoft);color:var(--fg)}.badge.warn{border:1px solid var(--mut)}
+.skip{background:var(--soft);border-radius:10px;padding:8px 12px;margin-top:10px}
+.chart{width:100%;height:auto;display:block}.wick{stroke-width:1}.wick.up{stroke:var(--up)}.wick.dn{stroke:var(--dn)}.body.up{fill:var(--up)}.body.dn{fill:var(--dn)}
+.zone{fill:var(--zone)}.lv{stroke-width:1.2;stroke-dasharray:5 3}.lv.aim{stroke:var(--fg)}.lv.inv{stroke:var(--mut)}
+.lvt{font-size:11px}.lvt.aim{fill:var(--fg)}.lvt.inv{fill:var(--mut)}.ax{font-size:11px;fill:var(--mut)}
+.ring{fill:none;stroke-width:1.6}.ring.sb,.path.sb{stroke:var(--win)}.ring.ss,.path.ss{stroke:var(--loss)}.side{font-size:10.5px}.side.sb{fill:var(--win)}.side.ss{fill:var(--loss)}
+.path{stroke-width:1;stroke-dasharray:2 3}.num{font-size:11px;fill:var(--fg);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mut)}.legend .k{display:inline-block;width:12px;height:8px;margin-right:4px;vertical-align:middle;border-radius:2px}
+.k.rb,.k.rs{border:1.6px solid var(--win);border-radius:50%;width:9px;height:9px}.k.rs{border-color:var(--loss)}
+.k.aim{border-top:2px dashed var(--fg);height:0}.k.inv{border-top:2px dashed var(--mut);height:0}.k.zone{background:var(--zone)}
+.trades{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:10px}.tr{background:var(--soft);border-radius:8px;padding:8px 10px;font-size:12px}
+.big{font-size:19px;font-weight:600}
+.bar{display:grid;grid-template-columns:84px 1fr 64px;gap:8px;align-items:center;font-size:13px;margin:5px 0}.sub{margin:-4px 0 6px 92px}
+.track{height:10px;background:var(--soft);border-radius:5px;overflow:hidden}.track i{display:block;height:100%}
+.fw{fill:var(--win);background:var(--win)}.fz{fill:var(--mut)}.fl{fill:var(--loss);background:var(--loss)}
+.spark{width:100%;height:auto}.zero{stroke:var(--line)}.cum{fill:none;stroke:var(--acc);stroke-width:2}.dot{fill:var(--acc)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px}@media(max-width:560px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}.kpi .l{font-size:12px;color:var(--mut)}.kpi .v{font-size:22px;font-weight:600}
+.kpi .v.explanation{font-size:14px;line-height:1.5;margin-top:4px}.group-summary{font-size:13px;margin:7px 0}.bar{grid-template-columns:84px 1fr 76px}
+.verd{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:6px;margin-top:6px}.verd div{background:var(--soft);border-radius:8px;padding:6px;text-align:center;font-size:12px}
+.verd b{display:block;font-size:14px}.cal{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+.cal div{border-radius:6px;padding:6px 4px;text-align:center;font-size:11px;min-height:46px;background:var(--soft)}.cal b{display:block;font-size:13px}
+.cal .h{background:none;color:var(--mut);min-height:auto;padding:0}
+.top3{margin:0;padding-left:20px}.top3 li{margin:4px 0}.next{background:var(--accsoft);border-radius:8px;padding:8px 12px}
+.ev{display:grid;grid-template-columns:150px 1fr;gap:4px 10px;font-size:13px}.ev span:nth-child(odd){color:var(--mut)}
+.list a{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--fg)}
+footer{font-size:12px;color:var(--mut);text-align:center;margin-top:20px}
+.tbl{width:100%;border-collapse:collapse;margin-bottom:12px;font-size:14px}.tbl th{font-size:14px;color:var(--fg);font-weight:700;text-align:left;padding:6px 10px;border-bottom:1px solid var(--line)}
+.tbl td{padding:8px 10px;border-bottom:1px solid var(--line)}.tbl td:first-child{font-weight:600;width:28%}.tbl .mu{color:var(--mut)}.tbl tr.hl td{background:var(--soft)}
+.p1,.p2{font-size:11px;border-radius:4px;padding:1px 6px;margin-right:6px;white-space:nowrap}.p1{background:var(--fg);color:#111}.p2{border:1px dashed var(--mut);color:var(--mut)}
+.big2{font-size:22px;font-weight:600;margin:2px 0}.kv{display:grid;grid-template-columns:150px 1fr;gap:6px 10px;font-size:14px;margin-top:10px}.kv span:nth-child(odd){color:var(--mut)}
+@media(max-width:560px){.kv{grid-template-columns:120px 1fr}}
+.why{font-size:14px;line-height:1.75;margin-top:8px}.why ul{margin:0;padding-left:18px}
+.t4 th,.t4 td{padding:8px 4px;text-align:center}.t4 td:first-child,.t4 th:first-child{text-align:left;width:auto;padding-left:8px}.t4 th{font-size:12px;color:var(--mut);font-weight:400}
+.sd{font-size:13px;border-radius:4px;padding:2px 7px;white-space:nowrap}.sd.p1{margin:0}.sd.p2{margin:0}.tlg{font-size:11px;margin:4px 0 12px;text-align:right}
+summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}.scd summary .row{margin:0;flex-wrap:nowrap}
+.sm{font-size:17px;white-space:nowrap}.chev{margin-left:auto;width:9px;height:9px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:rotate(45deg);flex:none;transition:transform .15s}
+details[open] .chev{transform:rotate(-135deg)}.qk{font-size:13px;margin-top:6px}details[open] .qt{display:none}.qk{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.scd .tag{white-space:nowrap}details.scd[open] summary{margin-bottom:8px}.scd{scroll-margin-top:10px}
+a.cl{color:inherit;text-decoration:none}.oa{text-decoration:underline!important}
+.kls{margin-top:12px}.kl{margin-top:10px}.kl:first-child{margin-top:0}.kh{font-size:13px;color:var(--mut);white-space:nowrap}.kl ul{margin:2px 0 0;padding-left:18px;font-size:14px;line-height:1.7}
+.review-kv{display:grid;grid-template-columns:100px 1fr;gap:6px 12px;font-size:14px}.evidence{border-top:1px solid var(--line);padding-top:8px;overflow-wrap:anywhere}
+.c2{border-top:1px solid var(--line);margin-top:12px;padding-top:10px;font-size:14px}.c2 .h{display:flex;gap:8px;align-items:center}
+</style></head><body><main><nav><a href="index.html">All pages</a><a href="../ja/scenario-2026-12-01-ny.html">日本語</a></nav><header><div><div class="d">US on winter time. All times JST</div><h1>Tue Dec 1 · New York market scenario</h1></div></header><style>
+.scn{--buy:#14984a;--buy-l:#e7f6ec;--sell:#d0021b;--sell-l:#fdecee;--gray:#8a8a8a;--cand:#555;--mut2:#6b6b6b;--ln:#e3e3e3;--bgc:#fff}
+@media (prefers-color-scheme:dark){.scn{--buy:#3ccf6e;--buy-l:#12301c;--sell:#ff4d5e;--sell-l:#3a1418;--gray:#9a9a9a;--cand:#bbb;--mut2:#a0a0a0;--ln:#333;--bgc:#141414}}
+.scn{--bg:var(--bgc)}.scn .sc{background:none;--dir:var(--sell);--dir-l:var(--sell-l);--opp:var(--buy);border:2px solid var(--dir);border-radius:10px;padding:12px 12px 10px;margin:0 0 18px}
+.scn .sc.buy{--dir:var(--buy);--dir-l:var(--buy-l);--opp:var(--sell)}
+.scn .stag{font-size:12px;color:var(--mut2)}.scn .stag b{font-size:12px;color:var(--dir);border:1.5px solid var(--dir);border-radius:10px;padding:1px 8px;margin-right:6px;background:none}
+.scn .shd{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:4px 0 0}.scn .xsym{font-size:24px;font-weight:700;color:var(--dir)}
+.scn .setf{font-size:14px;font-weight:700}.scn .sk{font-size:13px;color:var(--mut2);margin:8px 0 0}.scn ul{margin:2px 0 0;padding-left:1.1em}.scn li{margin:1px 0}
+.scn .sen li{background:var(--dir-l);border-radius:4px;padding:1px 4px}.scn b.sp{font-size:16px}
+.scn svg{width:100%;height:auto;display:block;margin:10px 0 4px}
+.scn .snone{border:1px solid var(--ln);border-radius:10px;padding:14px;margin:0 0 18px;font-size:20px;font-weight:700}
+.scn .tx{font-size:11px;fill:var(--mut2)}.scn .tx-entry{font-size:11px;fill:var(--dir);font-weight:700}.scn .lbg{fill:var(--bgc)}
+.scn .ln{stroke:var(--gray);stroke-width:1;stroke-dasharray:2 3}.scn .ln-entry{stroke:var(--dir);stroke-width:1.2;stroke-dasharray:3 2}
+.scn .ln-inval{stroke:currentColor;stroke-width:1;stroke-dasharray:6 3;opacity:.6}
+.scn .band{fill:var(--dir);opacity:.08}.scn .now{stroke:var(--gray);stroke-width:1;stroke-dasharray:3 3}
+.scn .wick{stroke:var(--cand);stroke-width:1}.scn .cu{fill:var(--cand)}.scn .cd{fill:var(--bgc);stroke:var(--cand);stroke-width:.8}
+.scn .p-gray{stroke:var(--gray);stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.scn .p-sell{stroke:var(--sell);stroke-width:2.5;fill:none;stroke-linejoin:round}.scn .p-buy{stroke:var(--buy);stroke-width:2.5;fill:none;stroke-linejoin:round}
+.scn .dot-sell{fill:var(--sell)}.scn .dot-buy{fill:var(--buy)}.scn .tx-sell{font-size:11px;fill:var(--sell);font-weight:700}.scn .tx-buy{font-size:11px;fill:var(--buy);font-weight:700}
+.scn .tx-subnote{font-size:11px;fill:var(--opp);font-weight:700}
+.scn h2.sj{font-size:14px;color:#d0021b;border-bottom:1px solid var(--ln);padding-bottom:3px;margin:22px 0 8px}
+.scn .stw{overflow-x:auto}.scn table.jt{border-collapse:collapse;width:100%;font-size:12px}.scn .jt th,.scn .jt td{border-bottom:1px solid var(--ln);padding:4px 3px;text-align:center;vertical-align:middle}
+.scn .jt th:first-child,.scn .jt td:first-child{text-align:left;color:var(--mut2);white-space:nowrap}
+.scn .su{color:var(--buy);font-weight:700}.scn .sd{color:var(--sell);font-weight:700}.scn .sn{color:var(--gray)}
+.scn .xsel{outline:2.5px solid currentColor;outline-offset:-2px;border-radius:4px}
+.scn .swhy{font-size:13px}.scn .swhy .s{font-weight:700;margin-top:8px}.scn .srule{font-size:12px;color:var(--mut2)}
+.scn.dk{--buy:#3ccf6e;--buy-l:#12301c;--sell:#ff4d5e;--sell-l:#3a1418;--gray:#9a9a9a;--cand:#bbb;--mut2:#a0a0a0;--ln:#2b2b30;--bgc:#0e0e10}
+</style><div class="scn dk"><div class="sc buy"><div class="stag"><b>デイトレ寄り</b>保有 23:45〜2:00</div><div class="shd"><span class="xsym">NAS100 買い</span><span class="setf">エントリー足：15分足</span></div><svg viewBox="0 0 360 260" xmlns="http://www.w3.org/2000/svg" role="img">
+<line x1="6" y1="11" x2="22" y2="11" class="p-gray"/><text x="26" y="15" class="tx">予想の値動き</text>
+<line x1="104" y1="11" x2="120" y2="11" class="p-buy"/><text x="124" y="15" class="tx">BUY後</text>
+<line x1="168" y1="11" x2="184" y2="11" class="p-sell"/><text x="188" y="15" class="tx">SELL後</text>
+<rect x="170.0" y="26" width="143.1" height="210" class="band"/>
+<line x1="2" y1="37.3" x2="358" y2="37.3" class="ln"/>
+<line x1="2" y1="122.8" x2="358" y2="122.8" class="ln-entry"/>
+<line x1="2" y1="170.8" x2="358" y2="170.8" class="ln-inval"/>
+<line x1="2" y1="224.7" x2="358" y2="224.7" class="ln"/>
+<line x1="5.2" y1="167.6" x2="5.2" y2="189.8" class="wick"/>
+<rect x="4.5" y="170.5" width="1.4" height="9.7" class="cd"/>
+<line x1="7.5" y1="166.2" x2="7.5" y2="181.8" class="wick"/>
+<rect x="6.8" y="175.3" width="1.4" height="5.0" class="cu"/>
+<line x1="9.9" y1="171.2" x2="9.9" y2="178.3" class="wick"/>
+<rect x="9.2" y="175.0" width="1.4" height="1.3" class="cd"/>
+<line x1="12.2" y1="171.2" x2="12.2" y2="179.2" class="wick"/>
+<rect x="11.5" y="171.8" width="1.4" height="4.5" class="cu"/>
+<line x1="14.6" y1="125.9" x2="14.6" y2="185.2" class="wick"/>
+<rect x="13.9" y="137.1" width="1.4" height="41.2" class="cu"/>
+<line x1="17.0" y1="129.3" x2="17.0" y2="147.0" class="wick"/>
+<rect x="16.3" y="137.0" width="1.4" height="9.2" class="cd"/>
+<line x1="19.3" y1="136.5" x2="19.3" y2="152.9" class="wick"/>
+<rect x="18.6" y="146.1" width="1.4" height="2.3" class="cd"/>
+<line x1="21.7" y1="136.3" x2="21.7" y2="150.7" class="wick"/>
+<rect x="21.0" y="141.4" width="1.4" height="7.0" class="cu"/>
+<line x1="24.0" y1="139.2" x2="24.0" y2="152.8" class="wick"/>
+<rect x="23.3" y="141.3" width="1.4" height="11.4" class="cd"/>
+<line x1="26.4" y1="151.4" x2="26.4" y2="174.3" class="wick"/>
+<rect x="25.7" y="152.6" width="1.4" height="18.7" class="cd"/>
+<line x1="28.8" y1="156.9" x2="28.8" y2="172.7" class="wick"/>
+<rect x="28.0" y="162.4" width="1.4" height="8.8" class="cu"/>
+<line x1="31.1" y1="157.8" x2="31.1" y2="172.9" class="wick"/>
+<rect x="30.4" y="158.9" width="1.4" height="3.4" class="cu"/>
+<line x1="33.5" y1="154.4" x2="33.5" y2="172.8" class="wick"/>
+<rect x="32.8" y="158.9" width="1.4" height="4.3" class="cd"/>
+<line x1="35.8" y1="161.9" x2="35.8" y2="171.7" class="wick"/>
+<rect x="35.1" y="163.1" width="1.4" height="7.9" class="cd"/>
+<line x1="38.2" y1="160.6" x2="38.2" y2="184.5" class="wick"/>
+<rect x="37.5" y="162.4" width="1.4" height="8.8" class="cu"/>
+<line x1="40.5" y1="156.7" x2="40.5" y2="172.6" class="wick"/>
+<rect x="39.8" y="162.3" width="1.4" height="4.0" class="cd"/>
+<line x1="42.9" y1="143.5" x2="42.9" y2="167.8" class="wick"/>
+<rect x="42.2" y="155.4" width="1.4" height="11.0" class="cu"/>
+<line x1="45.2" y1="136.0" x2="45.2" y2="155.5" class="wick"/>
+<rect x="44.5" y="142.2" width="1.4" height="13.1" class="cu"/>
+<line x1="47.6" y1="128.5" x2="47.6" y2="144.4" class="wick"/>
+<rect x="46.9" y="130.9" width="1.4" height="11.6" class="cu"/>
+<line x1="50.0" y1="105.1" x2="50.0" y2="131.2" class="wick"/>
+<rect x="49.3" y="105.7" width="1.4" height="25.4" class="cu"/>
+<line x1="52.3" y1="98.0" x2="52.3" y2="110.0" class="wick"/>
+<rect x="51.6" y="105.9" width="1.4" height="3.9" class="cd"/>
+<line x1="54.7" y1="108.6" x2="54.7" y2="130.8" class="wick"/>
+<rect x="54.0" y="109.8" width="1.4" height="16.3" class="cd"/>
+<line x1="57.0" y1="122.2" x2="57.0" y2="150.0" class="wick"/>
+<rect x="56.3" y="126.1" width="1.4" height="8.2" class="cd"/>
+<line x1="59.4" y1="130.4" x2="59.4" y2="150.7" class="wick"/>
+<rect x="58.7" y="134.4" width="1.4" height="1.2" class="cd"/>
+<line x1="61.8" y1="131.8" x2="61.8" y2="146.0" class="wick"/>
+<rect x="61.0" y="135.4" width="1.4" height="8.0" class="cd"/>
+<line x1="64.1" y1="141.3" x2="64.1" y2="158.4" class="wick"/>
+<rect x="63.4" y="142.5" width="1.4" height="1.1" class="cu"/>
+<line x1="66.5" y1="134.5" x2="66.5" y2="144.3" class="wick"/>
+<rect x="65.8" y="140.7" width="1.4" height="1.9" class="cu"/>
+<line x1="68.8" y1="139.5" x2="68.8" y2="150.4" class="wick"/>
+<rect x="68.1" y="140.6" width="1.4" height="4.3" class="cd"/>
+<line x1="71.2" y1="142.0" x2="71.2" y2="160.0" class="wick"/>
+<rect x="70.5" y="145.4" width="1.4" height="5.0" class="cd"/>
+<line x1="73.5" y1="145.2" x2="73.5" y2="154.4" class="wick"/>
+<rect x="72.8" y="149.6" width="1.4" height="0.8" class="cu"/>
+<line x1="75.9" y1="147.7" x2="75.9" y2="156.4" class="wick"/>
+<rect x="75.2" y="149.1" width="1.4" height="1.1" class="cu"/>
+<line x1="78.2" y1="147.9" x2="78.2" y2="159.6" class="wick"/>
+<rect x="77.5" y="149.0" width="1.4" height="9.0" class="cd"/>
+<line x1="80.6" y1="153.7" x2="80.6" y2="173.0" class="wick"/>
+<rect x="79.9" y="157.9" width="1.4" height="14.5" class="cd"/>
+<line x1="83.0" y1="168.3" x2="83.0" y2="181.0" class="wick"/>
+<rect x="82.3" y="172.2" width="1.4" height="7.2" class="cd"/>
+<line x1="85.3" y1="170.0" x2="85.3" y2="184.2" class="wick"/>
+<rect x="84.6" y="176.0" width="1.4" height="3.5" class="cu"/>
+<line x1="87.7" y1="157.8" x2="87.7" y2="182.5" class="wick"/>
+<rect x="87.0" y="161.9" width="1.4" height="14.1" class="cu"/>
+<line x1="90.0" y1="159.5" x2="90.0" y2="171.4" class="wick"/>
+<rect x="89.3" y="161.9" width="1.4" height="6.9" class="cd"/>
+<line x1="92.4" y1="168.8" x2="92.4" y2="183.1" class="wick"/>
+<rect x="91.7" y="168.9" width="1.4" height="6.2" class="cd"/>
+<line x1="94.8" y1="161.9" x2="94.8" y2="179.1" class="wick"/>
+<rect x="94.0" y="163.5" width="1.4" height="11.7" class="cu"/>
+<line x1="97.1" y1="141.8" x2="97.1" y2="164.9" class="wick"/>
+<rect x="96.4" y="141.8" width="1.4" height="21.5" class="cu"/>
+<line x1="99.5" y1="141.8" x2="99.5" y2="160.7" class="wick"/>
+<rect x="98.8" y="141.8" width="1.4" height="11.7" class="cd"/>
+<line x1="101.8" y1="143.8" x2="101.8" y2="157.1" class="wick"/>
+<rect x="101.1" y="153.6" width="1.4" height="0.9" class="cd"/>
+<line x1="104.2" y1="140.5" x2="104.2" y2="157.0" class="wick"/>
+<rect x="103.5" y="142.1" width="1.4" height="12.4" class="cu"/>
+<line x1="106.5" y1="141.9" x2="106.5" y2="153.1" class="wick"/>
+<rect x="105.8" y="142.0" width="1.4" height="3.0" class="cd"/>
+<line x1="108.9" y1="135.7" x2="108.9" y2="146.2" class="wick"/>
+<rect x="108.2" y="140.5" width="1.4" height="4.5" class="cu"/>
+<line x1="111.2" y1="134.8" x2="111.2" y2="148.8" class="wick"/>
+<rect x="110.5" y="135.3" width="1.4" height="5.1" class="cu"/>
+<line x1="113.6" y1="132.5" x2="113.6" y2="145.1" class="wick"/>
+<rect x="112.9" y="135.2" width="1.4" height="8.4" class="cd"/>
+<line x1="116.0" y1="139.8" x2="116.0" y2="155.9" class="wick"/>
+<rect x="115.3" y="143.6" width="1.4" height="5.7" class="cd"/>
+<line x1="118.3" y1="118.3" x2="118.3" y2="150.1" class="wick"/>
+<rect x="117.6" y="133.8" width="1.4" height="15.6" class="cu"/>
+<line x1="120.7" y1="124.9" x2="120.7" y2="137.0" class="wick"/>
+<rect x="120.0" y="133.8" width="1.4" height="0.8" class="cd"/>
+<line x1="123.0" y1="109.2" x2="123.0" y2="134.3" class="wick"/>
+<rect x="122.3" y="113.3" width="1.4" height="20.8" class="cu"/>
+<line x1="125.4" y1="102.4" x2="125.4" y2="113.5" class="wick"/>
+<rect x="124.7" y="104.7" width="1.4" height="8.6" class="cu"/>
+<line x1="127.8" y1="81.9" x2="127.8" y2="106.7" class="wick"/>
+<rect x="127.0" y="90.7" width="1.4" height="13.9" class="cu"/>
+<line x1="130.1" y1="81.5" x2="130.1" y2="95.6" class="wick"/>
+<rect x="129.4" y="86.6" width="1.4" height="4.1" class="cu"/>
+<line x1="132.5" y1="67.6" x2="132.5" y2="87.4" class="wick"/>
+<rect x="131.8" y="69.8" width="1.4" height="16.7" class="cu"/>
+<line x1="134.8" y1="65.8" x2="134.8" y2="85.5" class="wick"/>
+<rect x="134.1" y="69.8" width="1.4" height="14.4" class="cd"/>
+<line x1="140" y1="26" x2="140" y2="236" class="now"/>
+<text x="155.0" y="232" class="tx" text-anchor="middle">≈</text>
+<polyline points="217.8,122.8 230.8,141.7 243.9,122.8 264.7,170.8 277.7,189.7 290.8,170.8 295.1,181.2" class="p-gray"/>
+<polyline points="295.1,181.2 313.1,224.7" class="p-sell"/>
+<polyline points="140.0,87.9 148.7,98.0 158.0,84.8 187.2,122.8 195.6,112.4" class="p-gray"/>
+<polyline points="195.6,112.4 202.5,103.9 217.8,122.8 235.0,98.0 248.5,111.2 272.1,65.8 285.6,79.0 308.1,37.3" class="p-buy"/>
+<circle cx="195.6" cy="112.4" r="5" class="dot-buy" stroke="var(--bg)" stroke-width="2"/>
+<text x="195.6" y="130.4" class="tx-buy" text-anchor="middle">BUY</text>
+<circle cx="308.1" cy="37.3" r="3.5" class="dot-buy"/>
+<circle cx="313.1" cy="224.7" r="3.5" class="dot-sell"/>
+<circle cx="295.1" cy="181.2" r="5" class="dot-sell" stroke="var(--bg)" stroke-width="2"/>
+<text x="295.1" y="171.2" class="tx-sell" text-anchor="middle">SELL</text>
+<rect x="3" y="24.3" width="175" height="13" rx="2" class="lbg"/>
+<text x="6" y="34.3" class="tx">27,474.7 メインシナリオTP目安</text>
+<rect x="3" y="109.8" width="152" height="13" rx="2" class="lbg"/>
+<text x="6" y="119.8" class="tx-entry">27,199.7 引き付けるライン</text>
+<rect x="3" y="157.8" width="130" height="13" rx="2" class="lbg"/>
+<text x="6" y="167.8" class="tx">27,045.2 シナリオ崩壊</text>
+<rect x="3" y="171.3" width="74" height="13" rx="2" class="lbg"/>
+<text x="6" y="181.3" class="tx-subnote">サブシナリオ</text>
+<rect x="3" y="211.7" width="152" height="13" rx="2" class="lbg"/>
+<text x="6" y="221.7" class="tx">26,871.9 サブシナリオ目標</text>
+<text x="4.0" y="248" class="tx" text-anchor="start">6:00</text>
+<text x="140.0" y="248" class="tx" text-anchor="middle">今 21:22</text>
+<text x="170.0" y="259" class="tx" text-anchor="middle">23:45</text>
+<text x="313.1" y="248" class="tx" text-anchor="middle">1:30</text>
+<text x="358.0" y="248" class="tx" text-anchor="end">2:00</text>
+</svg><div class="sk">エントリータイミング</div><ul class="sen"><li>23:45〜1:30に <b class=sp>27,199.7</b>（直近5日の高値）まで押したら、15分足で反発を確かめて買い</li><li>そのラインまで来る前に、15分足で直近の高値を抜けて伸び始めたら、そこから買い</li></ul><div class="sk">エントリーを避けるべきタイミング</div><ul><li>23:25〜23:45 米株の寄り付き</li><li>23:57〜0:05 ISM製造業景況指数・JOLTS求人件数</li><li>0:57〜1:03 ロンドン・フィックス</li></ul><div class="sk">保有（始まり〜終わり）</div><ul><li>23:45〜2:00（ここまでにTPか損切りにならなければ手で閉じる）</li></ul><div class="sk">引き付けるライン（重なり 2）</div><ul><li>27,199.7〜27,199.7：直近5日の高値・前日高値</li></ul><div class="sk">損切り</div><ul><li><b class=sp>27,184.8</b>（ラインの外＋スプレッド＋余裕）</li></ul><div class="sk">メインシナリオTP目安</div><ul><li><b class=sp>27,474.7</b>（大きいキリ番 27,500.0 の手前）・採算 18.24R</li></ul><div class="sk">シナリオ崩壊</div><ul><li><b class=sp>27,045.2</b>（4時間足のレジサポ帯）を4時間足の終値で下抜け</li></ul><div class="sk">サブシナリオ</div><ul><li>崩壊のあと 27,045.2 まで戻して反発したら売り → <b class=sp>26,871.9</b>（1時間足のレジサポ帯）</li></ul></div><div class="sc buy"><div class="stag"><b>スキャルピング寄り</b>保有 23:45〜2:00</div><div class="shd"><span class="xsym">NAS100 買い</span><span class="setf">エントリー足：5分足</span></div><svg viewBox="0 0 360 260" xmlns="http://www.w3.org/2000/svg" role="img">
+<line x1="6" y1="11" x2="22" y2="11" class="p-gray"/><text x="26" y="15" class="tx">予想の値動き</text>
+<line x1="104" y1="11" x2="120" y2="11" class="p-buy"/><text x="124" y="15" class="tx">BUY後</text>
+<line x1="168" y1="11" x2="184" y2="11" class="p-sell"/><text x="188" y="15" class="tx">SELL後</text>
+<rect x="170.0" y="26" width="143.1" height="210" class="band"/>
+<line x1="2" y1="37.3" x2="358" y2="37.3" class="ln"/>
+<line x1="2" y1="128.9" x2="358" y2="128.9" class="ln-entry"/>
+<line x1="2" y1="177.4" x2="358" y2="177.4" class="ln-inval"/>
+<line x1="2" y1="204.0" x2="358" y2="204.0" class="ln"/>
+<line x1="4.9" y1="177.3" x2="4.9" y2="197.1" class="wick"/>
+<rect x="4.3" y="183.8" width="1.2" height="7.4" class="cd"/>
+<line x1="6.8" y1="185.1" x2="6.8" y2="196.1" class="wick"/>
+<rect x="6.2" y="191.1" width="1.2" height="0.8" class="cd"/>
+<line x1="8.6" y1="188.8" x2="8.6" y2="207.4" class="wick"/>
+<rect x="8.0" y="191.8" width="1.2" height="14.7" class="cd"/>
+<line x1="10.4" y1="200.0" x2="10.4" y2="210.3" class="wick"/>
+<rect x="9.8" y="205.5" width="1.2" height="0.8" class="cu"/>
+<line x1="12.2" y1="204.1" x2="12.2" y2="219.8" class="wick"/>
+<rect x="11.7" y="205.6" width="1.2" height="8.8" class="cd"/>
+<line x1="14.1" y1="209.9" x2="14.1" y2="219.5" class="wick"/>
+<rect x="13.5" y="214.3" width="1.2" height="3.1" class="cd"/>
+<line x1="15.9" y1="202.6" x2="15.9" y2="219.9" class="wick"/>
+<rect x="15.3" y="205.4" width="1.2" height="12.0" class="cu"/>
+<line x1="17.8" y1="203.9" x2="17.8" y2="222.3" class="wick"/>
+<rect x="17.1" y="205.2" width="1.2" height="14.2" class="cd"/>
+<line x1="19.6" y1="210.4" x2="19.6" y2="224.7" class="wick"/>
+<rect x="19.0" y="212.1" width="1.2" height="7.2" class="cu"/>
+<line x1="21.4" y1="208.9" x2="21.4" y2="222.2" class="wick"/>
+<rect x="20.8" y="211.5" width="1.2" height="0.8" class="cu"/>
+<line x1="23.2" y1="199.7" x2="23.2" y2="212.7" class="wick"/>
+<rect x="22.6" y="203.5" width="1.2" height="8.7" class="cu"/>
+<line x1="25.1" y1="183.6" x2="25.1" y2="204.6" class="wick"/>
+<rect x="24.5" y="190.0" width="1.2" height="13.7" class="cu"/>
+<line x1="26.9" y1="186.3" x2="26.9" y2="198.4" class="wick"/>
+<rect x="26.3" y="190.1" width="1.2" height="3.3" class="cd"/>
+<line x1="28.8" y1="190.0" x2="28.8" y2="202.4" class="wick"/>
+<rect x="28.1" y="193.4" width="1.2" height="6.5" class="cd"/>
+<line x1="30.6" y1="193.5" x2="30.6" y2="204.9" class="wick"/>
+<rect x="30.0" y="199.8" width="1.2" height="1.1" class="cd"/>
+<line x1="32.4" y1="200.7" x2="32.4" y2="215.5" class="wick"/>
+<rect x="31.8" y="200.9" width="1.2" height="14.2" class="cd"/>
+<line x1="34.2" y1="213.5" x2="34.2" y2="223.1" class="wick"/>
+<rect x="33.6" y="215.0" width="1.2" height="5.9" class="cd"/>
+<line x1="36.1" y1="208.5" x2="36.1" y2="221.7" class="wick"/>
+<rect x="35.5" y="210.6" width="1.2" height="10.3" class="cu"/>
+<line x1="37.9" y1="206.4" x2="37.9" y2="216.8" class="wick"/>
+<rect x="37.3" y="206.7" width="1.2" height="4.0" class="cu"/>
+<line x1="39.8" y1="199.6" x2="39.8" y2="211.5" class="wick"/>
+<rect x="39.1" y="200.8" width="1.2" height="6.0" class="cu"/>
+<line x1="41.6" y1="190.0" x2="41.6" y2="204.0" class="wick"/>
+<rect x="41.0" y="192.6" width="1.2" height="8.1" class="cu"/>
+<line x1="43.4" y1="179.1" x2="43.4" y2="194.8" class="wick"/>
+<rect x="42.8" y="179.7" width="1.2" height="12.4" class="cu"/>
+<line x1="45.2" y1="177.4" x2="45.2" y2="189.4" class="wick"/>
+<rect x="44.6" y="179.7" width="1.2" height="9.0" class="cd"/>
+<line x1="47.1" y1="158.6" x2="47.1" y2="189.7" class="wick"/>
+<rect x="46.5" y="158.6" width="1.2" height="30.2" class="cu"/>
+<line x1="48.9" y1="158.7" x2="48.9" y2="177.1" class="wick"/>
+<rect x="48.3" y="158.7" width="1.2" height="15.3" class="cd"/>
+<line x1="50.8" y1="169.4" x2="50.8" y2="188.2" class="wick"/>
+<rect x="50.1" y="173.8" width="1.2" height="8.2" class="cd"/>
+<line x1="52.6" y1="173.0" x2="52.6" y2="182.4" class="wick"/>
+<rect x="52.0" y="177.0" width="1.2" height="5.1" class="cu"/>
+<line x1="54.4" y1="164.3" x2="54.4" y2="178.7" class="wick"/>
+<rect x="53.8" y="172.9" width="1.2" height="4.1" class="cu"/>
+<line x1="56.2" y1="161.9" x2="56.2" y2="175.5" class="wick"/>
+<rect x="55.6" y="172.9" width="1.2" height="0.9" class="cd"/>
+<line x1="58.1" y1="170.7" x2="58.1" y2="182.5" class="wick"/>
+<rect x="57.5" y="173.7" width="1.2" height="4.9" class="cd"/>
+<line x1="59.9" y1="163.7" x2="59.9" y2="182.4" class="wick"/>
+<rect x="59.3" y="171.5" width="1.2" height="7.0" class="cu"/>
+<line x1="61.8" y1="164.2" x2="61.8" y2="179.5" class="wick"/>
+<rect x="61.1" y="164.3" width="1.2" height="7.2" class="cu"/>
+<line x1="63.6" y1="156.7" x2="63.6" y2="165.6" class="wick"/>
+<rect x="63.0" y="159.1" width="1.2" height="5.3" class="cu"/>
+<line x1="65.4" y1="159.0" x2="65.4" y2="176.2" class="wick"/>
+<rect x="64.8" y="159.0" width="1.2" height="12.1" class="cd"/>
+<line x1="67.2" y1="162.8" x2="67.2" y2="175.9" class="wick"/>
+<rect x="66.7" y="166.0" width="1.2" height="5.2" class="cu"/>
+<line x1="69.1" y1="158.9" x2="69.1" y2="167.2" class="wick"/>
+<rect x="68.5" y="163.7" width="1.2" height="2.3" class="cu"/>
+<line x1="70.9" y1="151.2" x2="70.9" y2="165.5" class="wick"/>
+<rect x="70.3" y="160.8" width="1.2" height="2.9" class="cu"/>
+<line x1="72.8" y1="150.1" x2="72.8" y2="163.9" class="wick"/>
+<rect x="72.2" y="155.8" width="1.2" height="4.8" class="cu"/>
+<line x1="74.6" y1="149.1" x2="74.6" y2="160.8" class="wick"/>
+<rect x="74.0" y="155.8" width="1.2" height="0.9" class="cd"/>
+<line x1="76.4" y1="152.2" x2="76.4" y2="164.2" class="wick"/>
+<rect x="75.8" y="156.5" width="1.2" height="6.9" class="cd"/>
+<line x1="78.2" y1="155.6" x2="78.2" y2="169.5" class="wick"/>
+<rect x="77.7" y="163.7" width="1.2" height="1.8" class="cd"/>
+<line x1="80.1" y1="147.7" x2="80.1" y2="167.8" class="wick"/>
+<rect x="79.5" y="148.5" width="1.2" height="16.4" class="cu"/>
+<line x1="81.9" y1="144.2" x2="81.9" y2="158.1" class="wick"/>
+<rect x="81.3" y="148.4" width="1.2" height="1.5" class="cd"/>
+<line x1="83.8" y1="145.3" x2="83.8" y2="158.2" class="wick"/>
+<rect x="83.2" y="150.1" width="1.2" height="2.3" class="cd"/>
+<line x1="85.6" y1="150.9" x2="85.6" y2="163.9" class="wick"/>
+<rect x="85.0" y="152.3" width="1.2" height="9.2" class="cd"/>
+<line x1="87.4" y1="155.6" x2="87.4" y2="165.4" class="wick"/>
+<rect x="86.8" y="161.5" width="1.2" height="0.8" class="cu"/>
+<line x1="89.2" y1="161.6" x2="89.2" y2="174.6" class="wick"/>
+<rect x="88.7" y="161.9" width="1.2" height="8.9" class="cd"/>
+<line x1="91.1" y1="159.8" x2="91.1" y2="180.7" class="wick"/>
+<rect x="90.5" y="170.4" width="1.2" height="0.8" class="cu"/>
+<line x1="92.9" y1="137.5" x2="92.9" y2="171.6" class="wick"/>
+<rect x="92.3" y="137.8" width="1.2" height="32.7" class="cu"/>
+<line x1="94.8" y1="122.0" x2="94.8" y2="146.7" class="wick"/>
+<rect x="94.2" y="137.9" width="1.2" height="4.7" class="cd"/>
+<line x1="96.6" y1="136.8" x2="96.6" y2="150.4" class="wick"/>
+<rect x="96.0" y="142.5" width="1.2" height="3.6" class="cd"/>
+<line x1="98.4" y1="132.3" x2="98.4" y2="147.4" class="wick"/>
+<rect x="97.8" y="140.4" width="1.2" height="5.8" class="cu"/>
+<line x1="100.2" y1="139.3" x2="100.2" y2="149.4" class="wick"/>
+<rect x="99.7" y="140.7" width="1.2" height="5.9" class="cd"/>
+<line x1="102.1" y1="142.6" x2="102.1" y2="151.2" class="wick"/>
+<rect x="101.5" y="146.5" width="1.2" height="0.8" class="cu"/>
+<line x1="103.9" y1="132.6" x2="103.9" y2="147.0" class="wick"/>
+<rect x="103.3" y="133.6" width="1.2" height="13.0" class="cu"/>
+<line x1="105.8" y1="118.4" x2="105.8" y2="133.1" class="wick"/>
+<rect x="105.2" y="120.1" width="1.2" height="12.9" class="cu"/>
+<line x1="107.6" y1="107.8" x2="107.6" y2="122.5" class="wick"/>
+<rect x="107.0" y="114.2" width="1.2" height="5.8" class="cu"/>
+<line x1="109.4" y1="105.0" x2="109.4" y2="114.5" class="wick"/>
+<rect x="108.8" y="110.7" width="1.2" height="3.5" class="cu"/>
+<line x1="111.2" y1="101.8" x2="111.2" y2="111.1" class="wick"/>
+<rect x="110.7" y="102.2" width="1.2" height="8.4" class="cu"/>
+<line x1="113.1" y1="97.2" x2="113.1" y2="109.1" class="wick"/>
+<rect x="112.5" y="100.8" width="1.2" height="1.6" class="cu"/>
+<line x1="114.9" y1="85.8" x2="114.9" y2="103.9" class="wick"/>
+<rect x="114.3" y="89.6" width="1.2" height="11.0" class="cu"/>
+<line x1="116.8" y1="73.1" x2="116.8" y2="95.7" class="wick"/>
+<rect x="116.2" y="73.6" width="1.2" height="16.0" class="cu"/>
+<line x1="118.6" y1="65.3" x2="118.6" y2="83.6" class="wick"/>
+<rect x="118.0" y="73.5" width="1.2" height="5.3" class="cd"/>
+<line x1="120.4" y1="64.6" x2="120.4" y2="80.5" class="wick"/>
+<rect x="119.8" y="76.3" width="1.2" height="2.7" class="cu"/>
+<line x1="122.2" y1="72.2" x2="122.2" y2="84.4" class="wick"/>
+<rect x="121.7" y="76.1" width="1.2" height="5.6" class="cd"/>
+<line x1="124.1" y1="69.4" x2="124.1" y2="86.6" class="wick"/>
+<rect x="123.5" y="72.5" width="1.2" height="8.7" class="cu"/>
+<line x1="125.9" y1="61.3" x2="125.9" y2="73.8" class="wick"/>
+<rect x="125.3" y="62.9" width="1.2" height="9.4" class="cu"/>
+<line x1="127.8" y1="49.3" x2="127.8" y2="63.7" class="wick"/>
+<rect x="127.2" y="53.9" width="1.2" height="8.9" class="cu"/>
+<line x1="129.6" y1="43.0" x2="129.6" y2="54.0" class="wick"/>
+<rect x="129.0" y="46.3" width="1.2" height="7.7" class="cu"/>
+<line x1="131.4" y1="40.1" x2="131.4" y2="54.1" class="wick"/>
+<rect x="130.8" y="46.3" width="1.2" height="6.3" class="cd"/>
+<line x1="133.2" y1="50.7" x2="133.2" y2="63.3" class="wick"/>
+<rect x="132.7" y="52.6" width="1.2" height="9.4" class="cd"/>
+<line x1="135.1" y1="53.6" x2="135.1" y2="70.8" class="wick"/>
+<rect x="134.5" y="61.8" width="1.2" height="6.9" class="cd"/>
+<line x1="140" y1="26" x2="140" y2="236" class="now"/>
+<text x="155.0" y="232" class="tx" text-anchor="middle">≈</text>
+<polyline points="217.3,128.9 228.6,147.8 239.8,128.9 250.2,144.2 260.1,130.9 277.7,177.4 288.9,196.3 300.1,177.4 305.2,187.8" class="p-gray"/>
+<polyline points="305.2,187.8 313.1,204.0" class="p-sell"/>
+<polyline points="140.0,74.6 148.1,86.6 156.3,73.4 187.2,128.9 195.5,118.5" class="p-gray"/>
+<polyline points="195.5,118.5 202.3,110.0 217.3,128.9 238.4,90.3 251.8,103.6 272.0,67.8 285.4,81.0 308.1,37.3" class="p-buy"/>
+<circle cx="195.5" cy="118.5" r="5" class="dot-buy" stroke="var(--bg)" stroke-width="2"/>
+<text x="195.5" y="136.5" class="tx-buy" text-anchor="middle">BUY</text>
+<circle cx="308.1" cy="37.3" r="3.5" class="dot-buy"/>
+<circle cx="313.1" cy="204.0" r="3.5" class="dot-sell"/>
+<circle cx="305.2" cy="187.8" r="5" class="dot-sell" stroke="var(--bg)" stroke-width="2"/>
+<text x="305.2" y="177.8" class="tx-sell" text-anchor="middle">SELL</text>
+<rect x="3" y="24.3" width="175" height="13" rx="2" class="lbg"/>
+<text x="6" y="34.3" class="tx">27,388.8 メインシナリオTP目安</text>
+<rect x="3" y="115.9" width="152" height="13" rx="2" class="lbg"/>
+<text x="6" y="125.9" class="tx-entry">27,200.0 引き付けるライン</text>
+<rect x="3" y="164.4" width="130" height="13" rx="2" class="lbg"/>
+<text x="6" y="174.4" class="tx">27,100.0 シナリオ崩壊</text>
+<rect x="3" y="177.9" width="74" height="13" rx="2" class="lbg"/>
+<text x="6" y="187.9" class="tx-subnote">サブシナリオ</text>
+<rect x="3" y="191.0" width="152" height="13" rx="2" class="lbg"/>
+<text x="6" y="201.0" class="tx">27,045.2 サブシナリオ目標</text>
+<text x="4.0" y="248" class="tx" text-anchor="start">15:00</text>
+<text x="140.0" y="248" class="tx" text-anchor="middle">今 21:22</text>
+<text x="170.0" y="259" class="tx" text-anchor="middle">23:45</text>
+<text x="313.1" y="248" class="tx" text-anchor="middle">1:30</text>
+<text x="358.0" y="248" class="tx" text-anchor="end">2:00</text>
+</svg><div class="sk">エントリータイミング</div><ul class="sen"><li>23:45〜1:30に <b class=sp>27,200.0</b>（キリ番）まで押したら、5分足で反発を確かめて買い</li><li>そのラインまで来る前に、5分足で直近の高値を抜けて伸び始めたら、そこから買い</li></ul><div class="sk">エントリーを避けるべきタイミング</div><ul><li>23:25〜23:45 米株の寄り付き</li><li>23:57〜0:05 ISM製造業景況指数・JOLTS求人件数</li><li>0:57〜1:03 ロンドン・フィックス</li></ul><div class="sk">保有（始まり〜終わり）</div><ul><li>23:45〜2:00（ここまでにTPか損切りにならなければ手で閉じる）</li></ul><div class="sk">引き付けるライン（重なり 3）</div><ul><li>27,199.7〜27,200.0：キリ番・前日高値・直近5日の高値</li></ul><div class="sk">損切り</div><ul><li><b class=sp>27,191.8</b>（ラインの外＋スプレッド＋余裕）</li></ul><div class="sk">メインシナリオTP目安</div><ul><li><b class=sp>27,388.8</b>（キリ番 27,400.0 の手前）・採算 22.74R</li></ul><div class="sk">シナリオ崩壊</div><ul><li><b class=sp>27,100.0</b>（キリ番）を1時間足の終値で下抜け</li></ul><div class="sk">サブシナリオ</div><ul><li>崩壊のあと 27,100.0 まで戻して反発したら売り → <b class=sp>27,045.2</b>（4時間足のレジサポ帯）</li></ul></div><h2 class="sj">【判断表】</h2><div class="stw"><table class="jt"><thead><tr><th></th><th>ドル円</th><th>金</th><th>JP225</th><th>NAS100</th></tr></thead><tbody><tr><td>ファンダ</td><td><span class="su">上</span></td><td><span class="sn">なし</span></td><td><span class="su">上</span></td><td><span class="su">上</span></td></tr><tr><td>今の価格</td><td>159.805</td><td>3,658.65</td><td>60,975</td><td>27,311.8</td></tr><tr><td>引き付けるライン（15分足）</td><td>159.792<br><small>重なり4</small></td><td class="sn">－</td><td>60,417<br><small>重なり4</small></td><td>27,199.7<br><small>重なり2</small></td></tr><tr><td>引き付けるライン（5分足）</td><td>159.792<br><small>重なり4</small></td><td class="sn">－</td><td class="sn">－</td><td>27,200.0<br><small>重なり3</small></td></tr><tr><td>引き付けるライン（1分足）</td><td>159.792<br><small>重なり6</small></td><td class="sn">－</td><td class="sn">－</td><td>27,300.0<br><small>重なり1</small></td></tr><tr><td>方向の先の重要ライン</td><td>160.000<br><small>大きいキリ番</small></td><td>－<br><small></small></td><td>61,500<br><small>大きいキリ番・4時間足のレジサポ帯・4時間足の山谷</small></td><td>27,500.0<br><small>大きいキリ番</small></td></tr><tr><td>採算（15分足）</td><td><span class="su">7.78</span></td><td><span class="sn">－</span></td><td><span class="su">4.00</span></td><td><span class="su xsel">18.24</span></td></tr><tr><td>採算（5分足）</td><td><span class="sn">0.52</span></td><td><span class="sn">－</span></td><td><span class="sn">－</span></td><td><span class="su xsel">22.74</span></td></tr><tr><td>採算（1分足）</td><td><span class="sn">0.43</span></td><td><span class="sn">－</span></td><td><span class="sn">－</span></td><td><span class="su">17.23</span></td></tr><tr><td>デイトレ寄り</td><td><span class="su">買い 15分足</span></td><td class="sn">見送り</td><td><span class="su">買い 15分足</span></td><td><span class="su xsel">買い 15分足</span></td></tr><tr><td>スキャルピング寄り</td><td class="sn">見送り</td><td class="sn">見送り</td><td class="sn">見送り</td><td><span class="su xsel">買い 5分足</span></td></tr></tbody></table></div><h2 class="sj">【理由】</h2><div class="swhy"><div>米2年債利回りは4.77%前後、米10年債は4.96%前後とそれぞれ約3bp上昇し、ドル指数は104.4〜104.6と20カ月ぶり高値圏で横ばい。AI・半導体の押し目買いでナスダック100先物は+0.2〜0.7%、今夜0:00にISM製造業景況指数とJOLTS求人件数、来週12月9日のFOMCは利上げがほぼ織り込み。</div><div class="xs">ドル円</div><ul><li>ファンダ：米2年・米10年がそろって約3bp上昇し、ドル指数も20カ月ぶり高値圏を保つ</li><li>15分足：買い。引き付けるラインの重なり＝前日高値・1時間足の山谷・1時間足のレジサポ帯・直近5日の高値。TPは大きいキリ番の手前、採算 7.78R</li><li>5分足：見送り（採算 0.52（1.0未満））</li><li>1分足：見送り（採算 0.43（1.0未満））</li></ul><div class="xs">金</div><ul><li>ファンダ：米10年は上昇だがドル指数は高値圏で横ばい、そろわないため中立</li><li>15分足：見送り（ファンダの向きがそろっていない）</li><li>5分足：見送り（ファンダの向きがそろっていない）</li><li>1分足：見送り（ファンダの向きがそろっていない）</li></ul><div class="xs">JP225</div><ul><li>ファンダ：ナスダック100先物が上向きで、ドル円も同じ上向き</li><li>15分足：買い。引き付けるラインの重なり＝1時間足のレジサポ帯・前日高値・1時間足の山谷・直近5日の高値。TPは大きいキリ番・4時間足のレジサポ帯・4時間足の山谷の手前、採算 4.00R</li><li>5分足：見送り（引き付けるライン候補（大きいキリ番）が遠い（15分足のATRの3.6倍））</li><li>1分足：見送り（引き付けるライン候補（大きいキリ番）が遠い（5分足のATRの7.2倍））</li></ul><div class="xs">NAS100</div><ul><li>ファンダ：AI・半導体株の押し目買いでナスダック先物が上向き、米金利の上昇は約3bpと小幅</li><li>15分足：買い。引き付けるラインの重なり＝直近5日の高値・前日高値。TPは大きいキリ番の手前、採算 18.24R</li><li>5分足：買い。引き付けるラインの重なり＝キリ番・前日高値・直近5日の高値。TPはキリ番の手前、採算 22.74R</li><li>1分足：買い。引き付けるラインの重なり＝キリ番。TPはキリ番の手前、採算 17.23R</li></ul></div><h2 class="sj">【この表の決まり】</h2><ul class="srule"><li>向きはファンダで決める（ドル円＝米2年・米10年・ドル指数、金＝米10年とドル指数、JP225・NAS100＝ナスダック）。ファンダの向きがそろわない銘柄は見送り</li><li>引き付けるライン＝今の価格から押し（売りなら戻り）側にある重要ラインのうち、重なりが一番多いもの（同じなら近いもの）。1つ上の足のATRの3倍より遠いものは使わない</li><li>重要ライン：前日・前週・前月の高安値、レジサポ帯、山谷（15分足は4時間足・1時間足、5分足は1時間足以上、1分足は15分足以上）、キリ番、ピボット（15分足は大きいキリ番だけ・ピボットなし）</li><li>損切りはラインの外＋スプレッド＋余裕。TPは方向の先の次の重要ラインの手前。シナリオ崩壊は損切りの外の次の重要ライン（15分足は4時間足、5分足は1時間足、1分足は15分足の終値で判断）</li><li>採算＝(TPまで−スプレッド)÷損切りまで。1.0以上だけ。一番大きいものを選び、0.2以内なら重なり→近さで決める</li><li>ダウの目線は使わない。上＝緑、下＝赤、なし＝灰色。枠で囲んだものが結論のカード</li></ul></div><section class="card"><h2>Schedule</h2><div class="why"><ul><li>0:00 ISM Manufacturing PMI</li><li>0:00 JOLTS Job Openings</li></ul></div></section><footer>Personal trading journal. Not investment advice.</footer></main></body></html>
