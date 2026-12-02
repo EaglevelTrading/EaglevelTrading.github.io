@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="en" style="color-scheme:dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Thu Dec 3 · Tokyo market scenario</title><meta property="og:title" content="Thu Dec 3 · Tokyo market scenario"><meta property="og:type" content="article"><meta property="og:url" content="https://eagleveltrading.github.io/en/scenario-2026-12-03-tokyo.html"><meta property="og:image" content="https://eagleveltrading.github.io/img/card-scenario-2026-12-03-tokyo.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Thu Dec 3 · Tokyo market scenario"><meta name="twitter:image" content="https://eagleveltrading.github.io/img/card-scenario-2026-12-03-tokyo.png"><style>
+:root{--bg:#0e0e10;--card:#17171a;--fg:#ececee;--mut:#9a9aa3;--line:#2b2b30;--soft:#202024;--acc:#e8e8eb;--accsoft:#26262b;
+--win:#35d08a;--loss:#ff5d6c;--zone:rgba(255,255,255,.09);--up:#d9d9de;--dn:#6b6b73}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,"Hiragino Sans","Yu Gothic UI","Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:16px 16px 40px}a{color:var(--mut)}
+nav{display:flex;justify-content:space-between;font-size:13px;margin-bottom:10px}nav a{text-decoration:none}
+header{border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+header .d{color:var(--mut);font-size:13px}header h1{margin:2px 0 0;font-size:24px;font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:14px}
+h2{font-size:16px;margin:0 0 10px;color:var(--fg)}.cap{font-size:12px;color:var(--mut);margin:10px 0 4px}
+.vs,.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:560px){.vs,.two{grid-template-columns:1fr}}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:3px 0}.reason{font-size:13px;color:var(--mut);margin:0 0 6px 50px}
+.tag{font-size:11px;background:var(--acc);color:#111;border-radius:4px;padding:1px 6px}
+.buy,.sell{color:var(--fg)}.win{color:var(--win)}.loss{color:var(--loss)}.muted{color:var(--mut)}.small{font-size:12px;margin-top:6px}
+.meter{display:inline-flex;gap:2px}.meter i{width:14px;height:6px;border-radius:3px;background:var(--line)}.meter i.on{background:var(--fg)}
+.badge{font-size:12px;border-radius:999px;padding:2px 10px;background:var(--soft);color:var(--mut)}.badge.good{background:var(--accsoft);color:var(--fg)}.badge.warn{border:1px solid var(--mut)}
+.skip{background:var(--soft);border-radius:10px;padding:8px 12px;margin-top:10px}
+.chart{width:100%;height:auto;display:block}.wick{stroke-width:1}.wick.up{stroke:var(--up)}.wick.dn{stroke:var(--dn)}.body.up{fill:var(--up)}.body.dn{fill:var(--dn)}
+.zone{fill:var(--zone)}.lv{stroke-width:1.2;stroke-dasharray:5 3}.lv.aim{stroke:var(--fg)}.lv.inv{stroke:var(--mut)}
+.lvt{font-size:11px}.lvt.aim{fill:var(--fg)}.lvt.inv{fill:var(--mut)}.ax{font-size:11px;fill:var(--mut)}
+.ring{fill:none;stroke-width:1.6}.ring.sb,.path.sb{stroke:var(--win)}.ring.ss,.path.ss{stroke:var(--loss)}.side{font-size:10.5px}.side.sb{fill:var(--win)}.side.ss{fill:var(--loss)}
+.path{stroke-width:1;stroke-dasharray:2 3}.num{font-size:11px;fill:var(--fg);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mut)}.legend .k{display:inline-block;width:12px;height:8px;margin-right:4px;vertical-align:middle;border-radius:2px}
+.k.rb,.k.rs{border:1.6px solid var(--win);border-radius:50%;width:9px;height:9px}.k.rs{border-color:var(--loss)}
+.k.aim{border-top:2px dashed var(--fg);height:0}.k.inv{border-top:2px dashed var(--mut);height:0}.k.zone{background:var(--zone)}
+.trades{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:10px}.tr{background:var(--soft);border-radius:8px;padding:8px 10px;font-size:12px}
+.big{font-size:19px;font-weight:600}
+.bar{display:grid;grid-template-columns:84px 1fr 64px;gap:8px;align-items:center;font-size:13px;margin:5px 0}.sub{margin:-4px 0 6px 92px}
+.track{height:10px;background:var(--soft);border-radius:5px;overflow:hidden}.track i{display:block;height:100%}
+.fw{fill:var(--win);background:var(--win)}.fz{fill:var(--mut)}.fl{fill:var(--loss);background:var(--loss)}
+.spark{width:100%;height:auto}.zero{stroke:var(--line)}.cum{fill:none;stroke:var(--acc);stroke-width:2}.dot{fill:var(--acc)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px}@media(max-width:560px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}.kpi .l{font-size:12px;color:var(--mut)}.kpi .v{font-size:22px;font-weight:600}
+.kpi .v.explanation{font-size:14px;line-height:1.5;margin-top:4px}.group-summary{font-size:13px;margin:7px 0}.bar{grid-template-columns:84px 1fr 76px}
+.verd{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:6px;margin-top:6px}.verd div{background:var(--soft);border-radius:8px;padding:6px;text-align:center;font-size:12px}
+.verd b{display:block;font-size:14px}.cal{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+.cal div{border-radius:6px;padding:6px 4px;text-align:center;font-size:11px;min-height:46px;background:var(--soft)}.cal b{display:block;font-size:13px}
+.cal .h{background:none;color:var(--mut);min-height:auto;padding:0}
+.top3{margin:0;padding-left:20px}.top3 li{margin:4px 0}.next{background:var(--accsoft);border-radius:8px;padding:8px 12px}
+.ev{display:grid;grid-template-columns:150px 1fr;gap:4px 10px;font-size:13px}.ev span:nth-child(odd){color:var(--mut)}
+.list a{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--fg)}
+footer{font-size:12px;color:var(--mut);text-align:center;margin-top:20px}
+.tbl{width:100%;border-collapse:collapse;margin-bottom:12px;font-size:14px}.tbl th{font-size:14px;color:var(--fg);font-weight:700;text-align:left;padding:6px 10px;border-bottom:1px solid var(--line)}
+.tbl td{padding:8px 10px;border-bottom:1px solid var(--line)}.tbl td:first-child{font-weight:600;width:28%}.tbl .mu{color:var(--mut)}.tbl tr.hl td{background:var(--soft)}
+.p1,.p2{font-size:11px;border-radius:4px;padding:1px 6px;margin-right:6px;white-space:nowrap}.p1{background:var(--fg);color:#111}.p2{border:1px dashed var(--mut);color:var(--mut)}
+.big2{font-size:22px;font-weight:600;margin:2px 0}.kv{display:grid;grid-template-columns:150px 1fr;gap:6px 10px;font-size:14px;margin-top:10px}.kv span:nth-child(odd){color:var(--mut)}
+@media(max-width:560px){.kv{grid-template-columns:120px 1fr}}
+.why{font-size:14px;line-height:1.75;margin-top:8px}.why ul{margin:0;padding-left:18px}
+.t4 th,.t4 td{padding:8px 4px;text-align:center}.t4 td:first-child,.t4 th:first-child{text-align:left;width:auto;padding-left:8px}.t4 th{font-size:12px;color:var(--mut);font-weight:400}
+.sd{font-size:13px;border-radius:4px;padding:2px 7px;white-space:nowrap}.sd.p1{margin:0}.sd.p2{margin:0}.tlg{font-size:11px;margin:4px 0 12px;text-align:right}
+summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}.scd summary .row{margin:0;flex-wrap:nowrap}
+.sm{font-size:17px;white-space:nowrap}.chev{margin-left:auto;width:9px;height:9px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:rotate(45deg);flex:none;transition:transform .15s}
+details[open] .chev{transform:rotate(-135deg)}.qk{font-size:13px;margin-top:6px}details[open] .qt{display:none}.qk{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.scd .tag{white-space:nowrap}details.scd[open] summary{margin-bottom:8px}.scd{scroll-margin-top:10px}
+a.cl{color:inherit;text-decoration:none}.oa{text-decoration:underline!important}
+.kls{margin-top:12px}.kl{margin-top:10px}.kl:first-child{margin-top:0}.kh{font-size:13px;color:var(--mut);white-space:nowrap}.kl ul{margin:2px 0 0;padding-left:18px;font-size:14px;line-height:1.7}
+.review-kv{display:grid;grid-template-columns:100px 1fr;gap:6px 12px;font-size:14px}.evidence{border-top:1px solid var(--line);padding-top:8px;overflow-wrap:anywhere}
+.c2{border-top:1px solid var(--line);margin-top:12px;padding-top:10px;font-size:14px}.c2 .h{display:flex;gap:8px;align-items:center}
+</style></head><body><main><nav><a href="index.html">All pages</a><a href="../ja/scenario-2026-12-03-tokyo.html">日本語</a></nav><header><div><div class="d">All times JST</div><h1>Thu Dec 3 · Tokyo market scenario</h1></div></header><style>
+.scn{--buy:#14984a;--buy-l:#e7f6ec;--sell:#d0021b;--sell-l:#fdecee;--gray:#8a8a8a;--cand:#555;--mut2:#6b6b6b;--ln:#e3e3e3;--bgc:#fff}
+@media (prefers-color-scheme:dark){.scn{--buy:#3ccf6e;--buy-l:#12301c;--sell:#ff4d5e;--sell-l:#3a1418;--gray:#9a9a9a;--cand:#bbb;--mut2:#a0a0a0;--ln:#333;--bgc:#141414}}
+.scn{--bg:var(--bgc)}.scn .sc{background:none;--dir:var(--sell);--dir-l:var(--sell-l);--opp:var(--buy);border:2px solid var(--dir);border-radius:10px;padding:12px 12px 10px;margin:0 0 18px}
+.scn .sc.buy{--dir:var(--buy);--dir-l:var(--buy-l);--opp:var(--sell)}
+.scn .stag{font-size:12px;color:var(--mut2)}.scn .stag b{font-size:12px;color:var(--dir);border:1.5px solid var(--dir);border-radius:10px;padding:1px 8px;margin-right:6px;background:none}
+.scn .shd{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:4px 0 0}.scn .xsym{font-size:24px;font-weight:700;color:var(--dir)}
+.scn .setf{font-size:14px;font-weight:700}.scn .sk{font-size:13px;color:var(--mut2);margin:8px 0 0}.scn ul{margin:2px 0 0;padding-left:1.1em}.scn li{margin:1px 0}
+.scn .sen li{background:var(--dir-l);border-radius:4px;padding:1px 4px}.scn b.sp{font-size:16px}
+.scn svg{width:100%;height:auto;display:block;margin:10px 0 4px}
+.scn .snone{border:1px solid var(--ln);border-radius:10px;padding:14px;margin:0 0 18px;font-size:20px;font-weight:700}
+.scn .tx{font-size:11px;fill:var(--mut2)}.scn .tx-entry{font-size:11px;fill:var(--dir);font-weight:700}.scn .lbg{fill:var(--bgc)}
+.scn .ln{stroke:var(--gray);stroke-width:1;stroke-dasharray:2 3}.scn .ln-entry{stroke:var(--dir);stroke-width:1.2;stroke-dasharray:3 2}
+.scn .ln-inval{stroke:currentColor;stroke-width:1;stroke-dasharray:6 3;opacity:.6}
+.scn .band{fill:var(--dir);opacity:.08}.scn .now{stroke:var(--gray);stroke-width:1;stroke-dasharray:3 3}
+.scn .wick{stroke:var(--cand);stroke-width:1}.scn .cu{fill:var(--cand)}.scn .cd{fill:var(--bgc);stroke:var(--cand);stroke-width:.8}
+.scn .p-gray{stroke:var(--gray);stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.scn .p-sell{stroke:var(--sell);stroke-width:2.5;fill:none;stroke-linejoin:round}.scn .p-buy{stroke:var(--buy);stroke-width:2.5;fill:none;stroke-linejoin:round}
+.scn .dot-sell{fill:var(--sell)}.scn .dot-buy{fill:var(--buy)}.scn .tx-sell{font-size:11px;fill:var(--sell);font-weight:700}.scn .tx-buy{font-size:11px;fill:var(--buy);font-weight:700}
+.scn .tx-subnote{font-size:11px;fill:var(--opp);font-weight:700}
+.scn h2.sj{font-size:14px;color:#d0021b;border-bottom:1px solid var(--ln);padding-bottom:3px;margin:22px 0 8px}
+.scn .stw{overflow-x:auto}.scn table.jt{border-collapse:collapse;width:100%;font-size:12px}.scn .jt th,.scn .jt td{border-bottom:1px solid var(--ln);padding:4px 3px;text-align:center;vertical-align:middle}
+.scn .jt th:first-child,.scn .jt td:first-child{text-align:left;color:var(--mut2);white-space:nowrap}
+.scn .su{color:var(--buy);font-weight:700}.scn .sd{color:var(--sell);font-weight:700}.scn .sn{color:var(--gray)}
+.scn .xsel{outline:2.5px solid currentColor;outline-offset:-2px;border-radius:4px}
+.scn .swhy{font-size:13px}.scn .swhy .s{font-weight:700;margin-top:8px}.scn .srule{font-size:12px;color:var(--mut2)}
+.scn .ibox{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.scn .ib{border:1px solid var(--ln);border-radius:6px;padding:4px 8px}
+.scn .il{font-size:11px;color:var(--mut2)}.scn .iv{font-size:17px;font-weight:700}
+.scn .caut{border:1.5px solid #d0021b;border-radius:10px;padding:8px 12px;margin:0 0 18px;font-size:13px}.scn .caut .ck{color:#d0021b;font-weight:700;font-size:13px}
+.scn .caut small{color:var(--mut2)}
+.scn.dk{--buy:#3ccf6e;--buy-l:#12301c;--sell:#ff4d5e;--sell-l:#3a1418;--gray:#9a9a9a;--cand:#bbb;--mut2:#a0a0a0;--ln:#2b2b30;--bgc:#0e0e10}
+</style><div class="scn dk"><div class="snone">今回はシナリオなし</div><h2 class="sj">【判断表】</h2><div class="stw"><table class="jt"><thead><tr><th></th><th>ドル円</th><th>金</th><th>JP225</th></tr></thead><tbody><tr><td>ファンダ</td><td><span class="su">上</span></td><td><span class="sn">なし</span></td><td><span class="sn">なし</span></td></tr><tr><td>今の価格</td><td>160.833</td><td>3,658.12</td><td>61,105</td></tr><tr><td>引き付けるライン（15分足）</td><td class="sn">－</td><td class="sn">－</td><td class="sn">－</td></tr><tr><td>引き付けるライン（5分足）</td><td class="sn">－</td><td class="sn">－</td><td class="sn">－</td></tr><tr><td>引き付けるライン（1分足）</td><td>160.810<br><small>重なり1</small></td><td class="sn">－</td><td class="sn">－</td></tr><tr><td>方向の先の重要ライン</td><td>160.899<br><small>前日高値</small></td><td>－<br><small></small></td><td>－<br><small></small></td></tr><tr><td>採算（15分足）</td><td><span class="sn">－</span></td><td><span class="sn">－</span></td><td><span class="sn">－</span></td></tr><tr><td>採算（5分足）</td><td><span class="sn">－</span></td><td><span class="sn">－</span></td><td><span class="sn">－</span></td></tr><tr><td>採算（1分足）</td><td><span class="sn">-0.16</span></td><td><span class="sn">－</span></td><td><span class="sn">－</span></td></tr><tr><td>デイトレ寄り</td><td class="sn">見送り</td><td class="sn">見送り</td><td class="sn">見送り</td></tr><tr><td>スキャルピング寄り</td><td class="sn">見送り</td><td class="sn">見送り</td><td class="sn">見送り</td></tr></tbody></table></div><h2 class="sj">【理由】</h2><div class="swhy"><div>昨夜の米国株はS&amp;P500が+0.2%前後と小幅高の一方、エヌビディア安で半導体株指数が-1.8%、ナスダックは-0.2%前後と軟調。米10年債利回りは5.07%（+1〜2bp）、米2年債は4.86%（+3bp）と上昇し、ドル指数は104.7と21カ月ぶりの高値圏で横ばい。ドル円は昨日161.47円まで上げた後、財務相の牽制で160.8円前後に戻し、今夜23:00の日米財務相会談を前に介入警戒が続く。日経225先物の夜間終値は61,140円で、前日の日経平均終値60,632.73円より約510円上。</div><div class="xs">ドル円</div><ul><li>ファンダ：米2年・米10年がそろって上昇し、ドル指数も高値圏で横ばい（2つ以上が上）</li><li>15分足：見送り（引き付けるライン候補（前月高値）が遠い（1時間足のATRの3.7倍））</li><li>5分足：見送り（引き付けるライン候補（キリ番）が遠い（15分足のATRの5.1倍））</li><li>1分足：見送り（採算 -0.16（1.0未満））</li></ul><div class="xs">金</div><ul><li>ファンダ：米10年は上昇、ドル指数は横ばいでそろわない（金は昨日+1.5%の3,659ドル）</li><li>15分足：見送り（ファンダの向きがそろっていない）</li><li>5分足：見送り（ファンダの向きがそろっていない）</li><li>1分足：見送り（ファンダの向きがそろっていない）</li></ul><div class="xs">JP225</div><ul><li>ファンダ：ナスダックは半導体安で小幅安だが、日経225先物の夜間は約510円の上窓で向きがそろわない</li><li>15分足：見送り（ファンダの向きがそろっていない）</li><li>5分足：見送り（ファンダの向きがそろっていない）</li><li>1分足：見送り（ファンダの向きがそろっていない）</li></ul></div><h2 class="sj">【この表の決まり】</h2><ul class="srule"><li>向きはファンダで決める（ドル円＝米2年・米10年・ドル指数、金＝米10年とドル指数、JP225・NAS100＝ナスダック）。ファンダの向きがそろわない銘柄は見送り</li><li>引き付けるライン＝今の価格から押し（売りなら戻り）側にある重要ラインのうち、重なりが一番多いもの（同じなら近いもの）。1つ上の足のATRの3倍より遠いものは使わない</li><li>重要ライン：前日・前週・前月の高安値、レジサポ帯、山谷（15分足は4時間足・1時間足、5分足は1時間足以上、1分足は15分足以上）、キリ番、ピボット（15分足は大きいキリ番だけ・ピボットなし）</li><li>損切りはラインの外＋スプレッド＋余裕。第1目標は方向の先の次の重要ラインの手前（ここで半分利確）、第2目標はその次の重要ラインの手前。シナリオ崩壊は損切りの外の次の重要ライン（15分足は4時間足、5分足は1時間足、1分足は15分足の終値で判断）</li><li>採算＝(TPまで−スプレッド)÷損切りまで。1.0以上だけ。一番大きいものを選び、0.2以内なら重なり→近さで決める</li><li>重要指標の15分前から発表の1分後までは新規エントリーしない</li><li>ダウの目線は使わない。上＝緑、下＝赤、なし＝灰色。枠で囲んだものが結論のカード</li></ul></div><footer>Personal trading journal. Not investment advice.</footer></main></body></html>
